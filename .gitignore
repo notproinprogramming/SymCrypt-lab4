@@ -38,6 +38,7 @@
 *.exe
 *.out
 *.app
+geffeanalysis
 
 # Build directories
 build/
